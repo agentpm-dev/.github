@@ -1,6 +1,6 @@
 # Getting help with AgentPM
 
-Start with the [documentation](https://agentpackagemanager.com/docs/latest) and [maintained examples](https://agentpackagemanager.com/docs/latest/examples).
+Start with the [documentation](https://agentpackagemanager.com/docs/latest) and [maintained examples](https://github.com/agentpm-dev/agentpm-examples).
 
 ## Where to get help
 
