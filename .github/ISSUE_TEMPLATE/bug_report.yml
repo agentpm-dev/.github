@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a reproducible non-security issue
+title: 'Bug: '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for reproducible bugs in this repository.
+        Do not include credentials, private package contents, or vulnerability details.
+        For suspected vulnerabilities follow the [security reporting policy](https://github.com/agentpm-dev/.github/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Affected version
+      description: AgentPM CLI, SDK, example or package version, as applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS and architecture, relevant runtime versions and other useful context.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Minimal commands or code, with any sensitive values removed.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: What did you expect to happen, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Additional information
+      description: Optional sanitized logs or other useful context.
