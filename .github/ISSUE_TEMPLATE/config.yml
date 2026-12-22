@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security reporting
+    url: https://github.com/agentpm-dev/.github/blob/main/SECURITY.md
+    about: Report a suspected vulnerability privately, not in a public issue.
+  - name: Help and product feedback
+    url: https://github.com/agentpm-dev/.github/blob/main/SUPPORT.md
+    about: Find the appropriate documentation, support or feedback channel.

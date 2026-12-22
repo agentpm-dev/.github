@@ -1,0 +1,23 @@
+name: Feature request
+description: Propose an improvement to this repository
+title: 'Feature: '
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to accomplish?
+      description: Describe your use case and what is preventing you from accomplishing it today.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What would a successful improvement enable?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and other context
+      description: Optional approaches you have tried or considered.
